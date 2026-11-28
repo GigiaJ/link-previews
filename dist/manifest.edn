@@ -1,0 +1,1 @@
+{:id :link-previews, :name "Link Previews", :description "Rich link previews and inline embeds for YouTube, X/Twitter, Reddit, Bluesky, TikTok, Instagram, Spotify, Vimeo, SoundCloud, Twitch, GitHub, and OpenGraph sites.", :theme-url "link-preview.css?v=2.0.4", :version "2.0.4", :external-scripts [], :path "plugin.edn"}
